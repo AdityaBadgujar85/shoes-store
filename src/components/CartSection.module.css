@@ -1,0 +1,56 @@
+.CartCard{
+    background-color: #212529;
+    border-radius: 0.5rem;
+    width: 98%;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 1rem;
+}
+.CartCard img{
+    width: 12rem;
+    height: 9rem;
+    padding: 0;
+    margin: 1rem;
+    border-radius: 0.5rem;
+}
+
+p{
+    color: rgb(255, 255, 255);
+}
+
+p.cart-p{
+    color: black;
+}
+
+.productTitle{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+    margin-right: 1rem;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.priceAndbutton{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.counterName{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+.counterName button{
+    border-radius: 100%;
+    width: 2rem;
+    height: 2rem;
+    background-color: #0d6efd;
+    border: none;
+    color: white;
+}
+
+.counterName button:hover {
+    background-color: 	#0b5ed7 ;
+    transform: translateZ(-2rem);
+}
