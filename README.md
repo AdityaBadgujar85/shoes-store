@@ -5,7 +5,8 @@ This project is a **React-based Online Shoe Store** that demonstrates how to man
 ---
 
 ## 🚀 Live Demo  
-(Deploy your project to Netlify or Vercel and add link here)  
+You can check the deployed project here:  
+🔗 [Shoes Store - Netlify Link](https://shoes-store-usestate-hook.netlify.app/)
 
 ---
 
