@@ -10,7 +10,6 @@ function NavBar() {
                   <Navbar bg="dark" expand="sm" fixed='top'>
                     <Container>
                         <Navbar.Brand>
-                            {/* <img src={require('')} alt="" /> */}
                             <h1 style={{color:"white"}}>ShoesStore</h1>
                         </Navbar.Brand>
                         <Nav className='ms-auto fw-bold'>
