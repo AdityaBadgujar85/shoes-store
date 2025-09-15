@@ -8,19 +8,19 @@ import Shoes6 from "../Img/Shoes6.jpg";
 const productData = [
   {
     id: 1,
-    productTitle: "Nike’s Senior Designer Explains What Went into the New Air Jordan XXXI",
+    productTitle: "Nike’s Air Jordan XXXI",
     price: 7999.00,
     path: Shoes
   },
   {
     id: 2,
-    productTitle: "The Air Jordan 1 High OG ‘Latte’ Is a Grande Sneaker Grail",
+    productTitle: "The Air Jordan 1 ",
     price: 5849.00,
     path: Shoes2
   },
   {
     id: 3,
-    productTitle: "MagMax NITRO Men's Maximum Cushioning Running Shoes",
+    productTitle: "MagMax NITRO Men's",
     price: 17999.00,
     path: Shoes3
   },
@@ -32,7 +32,7 @@ const productData = [
   },
   {
     id: 5,
-    productTitle: "BMW M Motorsport Electron E Pro Sneakers",
+    productTitle: "BMW M Motorsport",
     price: 4549.00,
     path: Shoes5
   },
